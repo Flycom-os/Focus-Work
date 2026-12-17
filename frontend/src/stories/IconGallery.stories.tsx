@@ -1,8 +1,8 @@
-import type { Meta, StoryObj } from '@storybook/nextjs-vite';
+﻿import type { Meta, StoryObj } from '@storybook/nextjs-vite';
 import { IconGallery } from '../components/IconGallery';
 
 const meta = {
-  title: 'Design System/Icon Gallery',
+  title: 'Focus UI / Mobile UI / Icon Gallery',
   component: IconGallery,
   parameters: {
     layout: 'fullscreen',
